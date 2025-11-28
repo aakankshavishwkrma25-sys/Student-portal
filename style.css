@@ -1,0 +1,413 @@
+*{
+    margin:0;
+    padding:0;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+body{
+    font-family: Verdana , sans-serif;
+    line-height: 1.6;
+    color:#333;
+    overflow-x: hidden;
+}
+header{
+  background-color: #333; 
+  position: fixed; 
+  width:100%;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+nav{
+    display: flex;
+    justify-content: flex-end;
+    gap: 30px;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+nav a{
+    color:white;
+    padding:7px;
+    border:2px solid blue;
+    border-radius: 15px;
+    font-size:10px;
+}
+a:hover{
+    background-color:green;
+    color:white;
+}
+h1{
+    font-size:25px;
+    color:#fff;
+    text-align:center;
+    padding:10px;
+}
+#home{
+  min-height: 100vh;
+  min-width:100%;  
+  padding: 60px;
+  margin-bottom: 10px;
+  border:1px gray;
+  border-radius: 4px; 
+  background-image: url("https://png.pngtree.com/thumb_back/fh260/background/20200713/pngtree-abstract-smooth-colorful-waves-background-image_353741.jpg");
+  background-size: cover;
+}
+#home  h2{
+    font-size:40px;
+    margin-bottom: 10px;
+    text-align:center;
+    padding:20px;
+}
+#home p{
+    font-size:20px;
+    text-align:center;
+}
+#home blockquote{
+    color:gray;
+    font-size:20px;
+}
+#profile{
+  min-height: 100vh;
+  min-width:100%;   
+  padding: 60px;
+  margin-bottom: 10px;
+  border:1px gray;
+  border-radius:4px;  
+  background-image: url("https://png.pngtree.com/thumb_back/fh260/background/20200713/pngtree-abstract-smooth-colorful-waves-background-image_353741.jpg");
+  background-size: cover;
+}
+#profile h2{
+    font-size:40px;
+    text-align:center;
+    padding:10px;
+}
+.content{
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  padding: 30px;
+  justify-content:space-between;
+}
+.image-div img{
+  width: 100%;
+  max-width: 300px;
+  border-radius:10px;
+}
+.text-div p{
+   color:black;
+   font-size:25px;
+   text-align: start;
+}
+.text-div h3{
+    font-size:30px;
+}
+#profile ul{
+    list-style-type:square;
+    padding-left: 20px;
+}
+#courses {
+  text-align: center;
+  min-height: 100vh;
+  min-width:100%;  
+  padding: 60px;
+  margin-bottom: 10px;
+  border:1px gray;
+  border-radius: 4px;  
+  background-image: url("https://png.pngtree.com/thumb_back/fh260/background/20200713/pngtree-abstract-smooth-colorful-waves-background-image_353741.jpg");
+  background-size: cover;
+}
+
+#courses h2 {
+  padding:10px;
+  font-size: 40px;
+}
+
+.course-list {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  list-style: none;
+}
+.course-list li {
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding:5px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  flex-basis: 150px;
+}
+.course {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px; 
+  padding: 20px;
+}
+
+.course-card {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  overflow: hidden;
+  text-align: center;
+  transform: translateY(-10px);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.course-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+.course-card img {
+  width:100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.course-card h3 {
+  font-size: 1.2rem;
+  color: #333;
+  margin: 15px 0 10px;
+}
+
+.course-card p {
+  font-size: 0.95rem;
+  color: #555;
+  padding: 0 10px;
+  margin-bottom: 15px;
+}
+
+.course-card button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding:10px 10px;
+  margin-bottom: 15px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.course-card button:hover {
+  background-color: #0056b3;
+}
+#feedback{
+  min-height: 100vh;
+  min-width:100%;   
+  padding:80px;
+  margin-bottom: 10px;
+  border:1px gray;
+  border-radius: 4px;  
+  background-image: url("https://png.pngtree.com/thumb_back/fh260/background/20200713/pngtree-abstract-smooth-colorful-waves-background-image_353741.jpg");
+  background-size: cover;
+}
+#feedback h2{
+    font-size:40px;
+    text-align:center;
+    padding-top: 10px;
+}
+
+    form {
+      display: flex;
+      flex-direction: column;
+      text-align:center;
+      align-items: center;
+      margin:100px;
+      border:1px solid gray;
+      background-color:gray;
+    }
+
+    label {
+      font-weight:bold;
+      font-size:30px;
+      color:black;
+    }
+
+    input, textarea, select {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 15px;
+      transition: border-color 0.3s;
+    }
+
+    input:focus, textarea:focus, select:focus {
+      border-color: #74b9ff;
+      outline: none;
+    }
+
+    button {
+      background-color:green;
+      color: white;
+      border:1px solid green;
+      padding: 12px;
+      font-size: 16px;
+      border-radius: 15px;
+      cursor: pointer;
+      margin:12px;
+      transition: background-color 0.3s;
+    }
+
+    button:hover {
+      background-color:blue;
+      color:white;
+    }
+#grades {
+  min-height: 100vh;
+  min-width:100%;  
+  padding: 60px;
+  margin-bottom: 10px;
+  border:1px gray;
+  border-radius: 4px; 
+  background-image: url("https://png.pngtree.com/thumb_back/fh260/background/20200713/pngtree-abstract-smooth-colorful-waves-background-image_353741.jpg");
+  background-size: cover;
+}
+#grades h2{
+    font-size: 40px;
+    color:black;
+    text-align: center;
+    padding:10px;
+}
+.grid-table {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  border: 2px solid black;
+  text-align: center;
+  font-size: 16px;
+}
+
+.grid-table div {
+  border: 1px solid gray;
+  padding: 20px;
+  background-color: #fff;
+}
+
+.grid-table .header {
+  background-color: #fff;
+  font-weight: bold;
+}
+
+.grid-table .footer {
+  background-color:#fff;
+  font-weight: bold;
+}
+#contact{
+  min-height: 100vh;
+  min-width:100%;  
+  padding:70px;
+  margin-top: 10px;
+  border:1px gray;
+  border-radius: 4px;  
+  background-image: url("https://png.pngtree.com/thumb_back/fh260/background/20200713/pngtree-abstract-smooth-colorful-waves-background-image_353741.jpg");
+  background-size: cover;
+  text-align: center;
+}
+#contact h2 {
+  margin-bottom: 15px;
+  font-size: 40px;
+  color:black;
+}
+
+#contact p {
+  margin-bottom: 10px;
+  color:black;
+  font-size:xx-large;
+}
+
+#contact a {
+  color: #0077cc;
+  text-decoration: none;
+}
+
+#contact a:hover {
+  color:black;
+  background-color: transparent;
+}
+footer {
+  background-color:gray; 
+  color: white;                
+  text-align: center;                    
+  margin-top:10px;
+  width:100vw;
+  padding:10px;
+}
+
+footer address {
+  font-style: normal;          
+  font-size: 1rem;
+  margin-bottom: 10px;
+}
+
+footer hr {
+  width: 80%;                  
+  margin: 5px;          
+  border: 0;
+  height: 1px;
+  background-color: #555;      
+}
+
+footer p {
+  font-size: 0.9rem;
+  margin-top: 5px;
+  color:white;                 
+}
+.footer-icons {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center; 
+  gap: 5px;             
+  padding: 5px;          
+}
+
+.footer-icons img {
+  width: 30px;          
+  height: 30px;
+  padding: 4px;   
+  color:white;      
+}
+@media (max-width: 768px) {
+  body {
+    font-size: 16px;
+    padding: 20px;
+  }
+
+  nav ul {
+    flex-direction: column; 
+    align-items: center;
+  }
+
+  .course-card {
+    width: 50%; 
+  }
+
+  h1, h2 {
+    font-size: 1.5rem;
+  }
+}
+@media (max-width: 480px) {
+  body {
+    font-size:14 rem;
+    padding: 10px;
+  }
+
+  nav ul {
+   flex-direction: column;
+    text-align: center;
+  }
+
+  .course-card {
+    width: 100%;
+    margin-bottom: 15px;
+  }
+
+  h1, h2 {
+    font-size: 1.2rem;
+  }
+  table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+}

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <h1>My Student Portal</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#profile">Profile</a>
+      <a href="#courses">Courses</a>
+      <a href="#feedback">Feedback</a>
+      <a href="#grades">Grades</a>
+      <a href="#contact">Contact Us</a>
+    </nav>
+  </header>
+  <main>
+    <div id="home">
+      <article>
+        <h2>Home</h2>
+        <p> Welcome to our <strong>Student Portal</strong> — a place designed to make your learning journey easier and
+          more enjoyable.
+          Here you can access your courses, track your progress, and connect with your mentors anytime.
+          Our goal is to help you grow with confidence and curiosity.
+          We believe that every student has the power to shine, and this platform helps you do just that.
+          <em>Learn, explore, and achieve your dreams!</em>
+          <em>Stay positive, stay inspired, and keep learning every day.</em>
+        <blockquote>
+          "Education is the most powerful weapon which you can use to change the world."
+        </blockquote>
+        </p>
+        <p>
+          This platform helps you stay organized, track your progress, and stay motivated throughout your learning
+          journey.
+        </p>
+      </article>
+    </div>
+
+    <div id="profile">
+      <h2>My Profile</h2>
+      <div class="content">
+        <div class="image-div">
+          <img src="akku.png" alt="myimage" width="300" height="300">
+        </div>
+        <div class="text-div">
+          <h3>Personal Details</h3>
+          <p>Name :- Aakanksha Vishwakrma</p>
+          <p>Age :- 20</p>
+          <p>Major :- Computer Science</p>
+          <h3>Hobbies</h3>
+          <ul>
+            <li>Reading</li>
+            <li>Play Footbal</li>
+            <li>Dancing</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div id="courses">
+      <h2>My Courses</h2>
+      <ol class="course-list">
+        <li>Intro of HTML</li>
+        <li>CSS Basic</li>
+        <li>JavaScript Fundamental</li>
+        <li>English</li>
+        <li>Soft Skills</li>
+      </ol>
+
+      <div class="course">
+        <div class="course-card">
+          <img
+            src="https://5.imimg.com/data5/SELLER/Default/2021/4/MI/WG/PA/82208872/maquetacion-email-html-500x500.png"
+            alt="HTML Course">
+          <h3>HTML Basics</h3>
+          <p>Learn the HTML (HyperText Markup Language) structure and content for web pages.</p>
+          <button>Enroll Now</button>
+        </div>
+
+        <div class="course-card">
+          <img src="https://www.mygreatlearning.com/blog/wp-content/uploads/2020/07/Blog-Info-graphics-1000X700-02.jpg"
+            alt="CSS Course">
+          <h3>CSS Styling</h3>
+          <p>CSS (Cascading Style Sheets) stylesStyles and designs webpages beautifully.</p>
+          <button>Enroll Now</button>
+        </div>
+
+        <div class="course-card">
+          <img src="https://img-c.udemycdn.com/course/480x270/5422984_16fc_2.jpg" alt="JavaScript Course">
+          <h3>JavaScript Fundamentals</h3>
+          <p>Adds interactivity to websites easily.</p>
+          <button>Enroll Now</button>
+        </div>
+
+        <div class="course-card">
+          <img src="https://bo-academy.com/wp-content/uploads/2024/01/english-course.jpg" alt="English Course">
+          <h3>English & Soft Skills</h3>
+          <p>Improves communication, confidence, and overall personality.</p>
+          <button>Enroll Now</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="feedback">
+      <h2>Submit Feedback</h2>
+      <form>
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name" required><br><br>
+        <label for="email">Email:</label><br>
+        <input type="mail" id="email" name="email" required><br><br>
+        <label for="feedbackText">Feecback:</label><br>
+        <textarea id="feedbackText" name="feedbackText" rows="5" cols="30" required></textarea><br><br>
+        <label for="rating">Rating:</label><br><br>
+        <select id="rating">
+          <option value="excellent">Excellent</option>
+          <option value="good">Good</option>
+          <option value="average">Average</option>
+          <option value="poor">Poor</option>
+        </select><br><br>
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+
+    <div id="grades">
+      <h2>Grades</h2>
+      <div class="grid-table">
+        <div class="header">Course Name</div>
+        <div class="header">Grade</div>
+        <div class="header">Credit</div>
+        <div>Intro of HTML</div>
+        <div>A</div>
+        <div>3</div>
+        <div>CSS Basic</div>
+        <div>B</div>
+        <div>3</div>
+        <div>JavaScript Fundamental</div>
+        <div>C</div>
+        <div>4</div>
+        <div class="footer" style="grid-column: 1 / 3;"><strong>Total Credits</strong></div>
+        <div class="footer1"><strong>10</strong></div>
+      </div>
+    </div>
+
+
+    <div id="contact">
+      <h2>Contact Us</h2>
+      <p><b>Email</b>:<a href="mailto:aakankshavishwkrma@gmail.com">aakankshavishwkrma@gmail.com</a></p>
+      <p><b>Phone</b>:+91-9770565871</p>
+      <p><b>Address</b>: Navgurukul Jashpur Chhattisgarh</p>
+    </div>
+  </main>
+
+  <footer>
+    <address>
+      Jashpur Chhattisgarh
+    </address>
+    <hr>
+    <p> & copy:2025 student portal.All rights reserved.</p>
+    <div class="footer-icons">
+      <a href=""><img src="https://codeyogi.io/twitter.png" alt="Twitter"></a>
+      <a href="https://www.instagram.com/"><img src="https://codeyogi.io/instagram.png" alt="Instagram"></a>
+      <a href="https://www.youtube.com/@lyfofakku"><img src="https://codeyogi.io/youtube.png" alt="YouTube"></a>
+      <a href="https://www.facebook.com/"><img src="https://codeyogi.io/facebook.png" alt="FaceBook"></a>
+    </div>
+  </footer>
+</body>
+
+</html>
